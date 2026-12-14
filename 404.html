@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script>
+var p = location.pathname;
+if (/^\/cinema-movie(\/|$)/.test(p)) location.replace("https://hamsci.github.io" + p + location.search + location.hash);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p>Page not found. The CINEMA-MOVIE site is at <a href="https://hamsci.github.io/cinema-movie/">https://hamsci.github.io/cinema-movie/</a>.</p>
+</body>
+</html>
